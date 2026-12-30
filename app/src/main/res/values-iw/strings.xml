@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tadiran IR</string>
+    <string name="ir_status_ready">אינפרה מוכן · 38 kHz</string>
+    <string name="ir_status_missing">אין משדר IR</string>
+    <string name="ir_status_transmitting">משדר 38 kHz…</string>
+    <string name="protocol_gree_short">Gree · אלפא</string>
+    <string name="protocol_gree_name">פרופיל A · Gree</string>
+    <string name="protocol_gree_desc">תדיראן אלפא, סופרים ודגמים חדשים (35+32 סיביות · 9000/4500µs)</string>
+    <string name="protocol_electra_short">Electra · קלאסי</string>
+    <string name="protocol_electra_name">פרופיל B · Electra / AUX</string>
+    <string name="protocol_electra_desc">דגמי תדיראן קלאסיים וישנים יותר (104 סיביות · 38 kHz)</string>
+    <string name="power_on">פועל</string>
+    <string name="power_off">כבוי</string>
+    <string name="power_button">הפעלה</string>
+    <string name="temp_up">העלאת טמפרטורה</string>
+    <string name="temp_down">הורדת טמפרטורה</string>
+    <string name="mode_auto">אוטומטי</string>
+    <string name="mode_cool">קירור</string>
+    <string name="mode_dry">ייבוש</string>
+    <string name="mode_fan">אוורור</string>
+    <string name="mode_heat">חימום</string>
+    <string name="mode_cycle">מצב</string>
+    <string name="fan_label">מאוורר</string>
+    <string name="fan_auto">אוטומטי</string>
+    <string name="fan_low">נמוך</string>
+    <string name="fan_medium">בינוני</string>
+    <string name="fan_high">גבוה</string>
+    <string name="swing_label">תריס</string>
+    <string name="swing_on">פועל</string>
+    <string name="swing_off">כבוי</string>
+    <string name="settings_title">פרוטוקול IR והגדרות</string>
+    <string name="language_label">שפה</string>
+    <string name="telemetry_title">מסגרת IR אחרונה (38 kHz)</string>
+    <string name="telemetry_idle">לחץ על כפתור בשלט כדי לקודד מסגרת מצב מלאה בתדר 38 kHz.</string>
+    <string name="no_ir_banner_title">לא זוהה משדר IR במכשיר זה</string>
+    <string name="no_ir_banner_desc">האותות מקודדים בתדר 38 kHz, אך שידור פיזי דורש משדר אינפרה-אדום מובנה.</string>
+    <string name="cd_protocol_selector">בחירת פרוטוקול תדיראן</string>
+    <string name="cd_power_button">הפעלה או כיבוי של המזגן</string>
+    <string name="cd_cool_quick">מעבר מהיר למצב קירור</string>
+    <string name="cd_heat_quick">מעבר מהיר למצב חימום</string>
+    <string name="cd_mode_cycle">החלפת מצב פעולה</string>
+    <string name="cd_fan_cycle">החלפת עוצמת מאוורר</string>
+    <string name="cd_swing_toggle">הפעלה או כיבוי של תנועת תריס</string>
+</resources>

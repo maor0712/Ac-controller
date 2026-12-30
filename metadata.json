@@ -1,0 +1,6 @@
+{
+  "name": "Tadiran IR",
+  "description": "Native 38kHz infrared remote control for Tadiran air conditioners supporting Gree and Electra/AUX protocols.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tadiran IR</string>
+    <string name="ir_status_ready">IR Ready · 38 kHz</string>
+    <string name="ir_status_missing">No IR Blaster</string>
+    <string name="ir_status_transmitting">Transmitting 38 kHz…</string>
+    <string name="protocol_gree_short">Gree · Alpha</string>
+    <string name="protocol_gree_name">Profile A · Gree</string>
+    <string name="protocol_gree_desc">Tadiran Alpha, Supreme &amp; newer models (35+32 bit · 9000/4500µs)</string>
+    <string name="protocol_electra_short">Electra · Classic</string>
+    <string name="protocol_electra_name">Profile B · Electra / AUX</string>
+    <string name="protocol_electra_desc">Older &amp; classic Tadiran models (104-bit · 38 kHz)</string>
+    <string name="power_on">ON</string>
+    <string name="power_off">STANDBY</string>
+    <string name="power_button">Power</string>
+    <string name="temp_up">Increase temperature</string>
+    <string name="temp_down">Decrease temperature</string>
+    <string name="mode_auto">Auto</string>
+    <string name="mode_cool">Cool</string>
+    <string name="mode_dry">Dry</string>
+    <string name="mode_fan">Fan</string>
+    <string name="mode_heat">Heat</string>
+    <string name="mode_cycle">Mode</string>
+    <string name="fan_label">Fan</string>
+    <string name="fan_auto">Auto</string>
+    <string name="fan_low">Low</string>
+    <string name="fan_medium">Med</string>
+    <string name="fan_high">High</string>
+    <string name="swing_label">Swing</string>
+    <string name="swing_on">On</string>
+    <string name="swing_off">Off</string>
+    <string name="settings_title">IR Protocol &amp; Settings</string>
+    <string name="language_label">Language</string>
+    <string name="telemetry_title">Last 38 kHz IR Frame</string>
+    <string name="telemetry_idle">Press any remote button to generate a 38 kHz full-state IR frame.</string>
+    <string name="no_ir_banner_title">No IR Blaster detected on this device</string>
+    <string name="no_ir_banner_desc">State frames are still encoded at 38 kHz, but hardware transmission requires a built-in IR emitter.</string>
+    <string name="cd_protocol_selector">Select Tadiran IR protocol</string>
+    <string name="cd_power_button">Toggle air conditioner power</string>
+    <string name="cd_cool_quick">Switch immediately to Cool mode</string>
+    <string name="cd_heat_quick">Switch immediately to Heat mode</string>
+    <string name="cd_mode_cycle">Cycle air conditioner mode</string>
+    <string name="cd_fan_cycle">Cycle fan speed</string>
+    <string name="cd_swing_toggle">Toggle vertical louver swing</string>
+</resources>
